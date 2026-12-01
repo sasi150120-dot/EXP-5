@@ -2,7 +2,7 @@
 
 | **Name:** |SASIKALA D | **Reg. No.:** |26018114 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 20/11/2026| **Batch / Section:** | |
 
 ---
 
